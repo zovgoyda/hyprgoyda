@@ -24,7 +24,7 @@ order = [ "default" ]
     [bar.default]
     auto_hide = false
     auto_hide_delay_ms = 0
-    background_opacity = 0.69999998807907104
+    background_opacity = 0.699999988079071
     border = "outline_variant"
     border_width = 0.0
     capsule = true
@@ -33,7 +33,7 @@ order = [ "default" ]
     capsule_group = []
     capsule_opacity = 1.0
     capsule_padding = 6.0
-    capsule_thickness = 0.75999999046325684
+    capsule_thickness = 0.7599999904632568
     center = [ "clock" ]
     compositor_blur = true
     concave_edge_corners = true
@@ -54,7 +54,8 @@ order = [ "default" ]
         "mpvpaper",
         "w-engine-widget",
         "current",
-        "bar_3"
+        "bar_3",
+        "bar_4"
     ]
     font_family = "JetBrains Mono"
     font_scale = 1.0
@@ -183,10 +184,10 @@ widget_order = [
         show_forecast = false
 
     [desktop_widgets.widget.desktop-widget-0000000000000003]
-    box_height = 72.0
-    box_width = 104.0
+    box_height = 48.0
+    box_width = 96.0
     cx = 3128.0
-    cy = 132.0
+    cy = 136.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -200,10 +201,10 @@ widget_order = [
         stat2 = "cpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000004]
-    box_height = 88.0
-    box_width = 120.0
-    cx = 3244.0
-    cy = 128.0
+    box_height = 48.0
+    box_width = 96.0
+    cx = 3232.0
+    cy = 136.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -219,9 +220,9 @@ widget_order = [
 
     [desktop_widgets.widget.desktop-widget-0000000000000005]
     box_height = 56.0
-    box_width = 112.0
-    cx = 3248.0
-    cy = 188.0
+    box_width = 96.0
+    cx = 3232.0
+    cy = 192.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -231,6 +232,7 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
         background = false
         display = "gauge"
+        gauge_layout = "horizontal"
         stat = "gpu_temp"
         stat2 = "cpu_temp"
 
@@ -238,11 +240,11 @@ widget_order = [
     box_height = 48.0
     box_width = 96.0
     cx = 3128.0
-    cy = 184.0
+    cy = 188.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
-    rotation = 0.0
+    rotation = -0.0
     type = "sysmon"
 
         [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
@@ -280,7 +282,7 @@ widget_order = [
     type = "label"
 
         [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
-        background_opacity = 0.53000000000000003
+        background_opacity = 0.53
         opacity = 1.0
         title = ""
 
@@ -303,10 +305,10 @@ widget_order = [
         title = "Системный монитор"
 
     [desktop_widgets.widget.desktop-widget-000000000000000a]
-    box_height = 40.0
+    box_height = 24.0
     box_width = 32.0
     cx = 3056.0
-    cy = 132.0
+    cy = 136.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -320,10 +322,10 @@ widget_order = [
         title = "CPU"
 
     [desktop_widgets.widget.desktop-widget-000000000000000b]
-    box_height = 24.0
+    box_height = 32.0
     box_width = 32.0
     cx = 3056.0
-    cy = 188.0
+    cy = 192.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -341,16 +343,15 @@ active_monitor_only = false
 active_opacity = 1.0
 active_scale = 1.0
 auto_hide = false
-background_opacity = 0.87999999523162842
+background_opacity = 0.8799999952316284
 border = "outline_variant"
 border_width = 0.0
 colorize_icons = true
 concave_edge_corners = true
 cross_axis_padding = 8
-enabled = false
 icon_size = 48
-inactive_opacity = 0.85000002384185791
-inactive_scale = 0.85000002384185791
+inactive_opacity = 0.8500000238418579
+inactive_scale = 0.8500000238418579
 item_spacing = 6
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
@@ -459,7 +460,7 @@ validate = [ "Return", "KP_Enter", "space" ]
 
 [location]
 custom_schedule = false
-latitude = 57.706899999999997
+latitude = 57.7069
 longitude = 57.7136
 sunrise = ""
 sunset = ""
@@ -475,7 +476,7 @@ grace_period_seconds = 0
 lock_before_suspend = true
 monitors = []
 tint_intensity = 0.30000001192092896
-transition = [ "fade", "wipe", "disc", "stripes", "zoom", "honeycomb", "vortex", "pixel", "diamond", "golden", "melt" ]
+transition = [ "crt" ]
 transition_duration = 1500.0
 wallpaper = ""
 
@@ -488,7 +489,10 @@ widget_order = [
     "lockscreen-widget-0000000000000001",
     "lockscreen-login-box@DP-1",
     "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-0000000000000003"
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@NOOP-1",
+    "lockscreen-widget-0000000000000004"
 ]
 
     [lockscreen_widgets.grid]
@@ -501,7 +505,6 @@ widget_order = [
     box_width = 720.0
     cx = 1720.0
     cy = 1321.0
-    enabled = true
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -520,6 +523,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -529,7 +534,6 @@ widget_order = [
     box_width = 810.0
     cx = 960.0
     cy = 898.0
-    enabled = true
     output = "HDMI-A-1"
     placement_height = 0.0
     placement_width = 0.0
@@ -548,16 +552,17 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2"]
     box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 898.0
-    enabled = true
+    box_width = 720.0
+    cx = 928.0
+    cy = 954.0
     output = "HDMI-A-2"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -576,6 +581,66 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@NOOP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 640.0
+    cy = 538.0
+    output = "NOOP-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@NOOP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 230.49996948242188
+    cy = 114.00000762939453
+    output = "WL-1"
+    placement_height = 243.0
+    placement_width = 461.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -584,8 +649,7 @@ widget_order = [
     box_height = 272.0
     box_width = 432.0
     cx = 1720.0
-    cy = 384.0
-    enabled = true
+    cy = 328.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -601,7 +665,6 @@ widget_order = [
     box_width = 352.0
     cx = 1544.0
     cy = 1104.0
-    enabled = true
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -616,7 +679,6 @@ widget_order = [
     box_width = 352.0
     cx = 1896.0
     cy = 1104.0
-    enabled = true
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -626,6 +688,17 @@ widget_order = [
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
         background = false
 
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 464.0
+    box_width = 704.0
+    cx = 928.0
+    cy = 540.0
+    output = "HDMI-A-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "calendar"
+
 [nightlight]
 enabled = false
 force = false
@@ -633,7 +706,7 @@ temperature_day = 6500
 temperature_night = 4000
 
 [notification]
-background_opacity = 0.97000002861022949
+background_opacity = 0.9700000286102295
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -655,7 +728,7 @@ show_app_name = true
 width = 360
 
 [osd]
-background_opacity = 0.97000002861022949
+background_opacity = 0.9700000286102295
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -897,7 +970,7 @@ umbriel_overview_type_to_launch_enabled = false
         variant = "default"
 
     [shell.shadow]
-    alpha = 0.55000001192092896
+    alpha = 0.550000011920929
     direction = "down"
 
     [shell.window_switcher]
@@ -962,7 +1035,7 @@ sync_color_scheme = true
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "niri", "qt" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt", "umbriel" ]
     community_ids = [
         "pywalfox",
         "discord",
@@ -975,6 +1048,8 @@ wallpaper_scheme = "m3-tonal-spot"
         "fastfetch",
         "hyprtoolkit",
         "papirus-icons",
+        "thunar",
+        "whitesur-icons",
         "yazi"
     ]
     enable_builtin_templates = true
@@ -1029,6 +1104,9 @@ type = "noctalia/wallpaper_depth:bar"
 
 [widget.bar_3]
 type = "raycursive/discord-voice:bar"
+
+[widget.bar_4]
+type = "demencia89/androidconnect:bar"
 
 [widget.clock]
 anchor = true
