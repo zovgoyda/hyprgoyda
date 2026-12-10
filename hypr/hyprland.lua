@@ -18,24 +18,8 @@
 ---@diagnostic disable: undefined-global
 
 local keybinds = require("modules.binds")
-
-------------------
----- MONITORS ----
-------------------
-
--- See https://wiki.hypr.land/Configuring/Basics/Monitors/
-hl.monitor({
-	output = "DP-1",
-	mode = "3440x1440@180",
-	position = "0x0",
-	scale = "1",
-})
-hl.monitor({
-	output = "HDMI-A-2",
-	mode = "1920x1080@100",
-	position = "-1920x30",
-	scale = "1",
-})
+local window_rules = require("modules.window_rules")
+local monitors = require("modules.outputs")
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -53,6 +37,7 @@ hl.monitor({
 hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
 	hl.exec_cmd("hyprpm reload -n")
+	hl.exec_cmd("~/.config/hypr/portals.sh")
 	--   hl.exec_cmd(terminal)
 	--   hl.exec_cmd("nm-applet")
 	--   hl.exec_cmd("waybar & hyprpaper & firefox")
@@ -253,76 +238,6 @@ hl.device({
 	sensitivity = -0.5,
 })
 
---------------------------------
----- WINDOWS AND WORKSPACES ----
---------------------------------
-
--- See https://wiki.hypr.land/Configuring/Basics/Window-Rules/
--- and https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
-
--- Example window rules that are useful
-
-hl.window_rule({
-	match = { class = "dev.noctalia.Noctalia" },
-	float = true,
-	size = { 1080, 920 },
-})
-
-hl.window_rule({
-	match = { title = "LACT" },
-	float = true,
-	size = {1280, 720 },
-})
-
-hl.window_rule({
-	match = { class = "steam_proton" },
-	float = true,
-	size = { 1280, 920 },
-})
-local suppressMaximizeRule = hl.window_rule({
-	-- Ignore maximize requests from all apps. You'll probably like this.
-	name = "suppress-maximize-events",
-	match = { class = ".*" },
-
-	suppress_event = "maximize",
-})
--- suppressMaximizeRule:set_enabled(false)
-hl.window_rule({
-	match = { class = "PortProton"},
-	float = true,
-})
-
-
-hl.window_rule({ -- Fix some dragging issues with XWayland
-	name = "fix-xwayland-drags",
-	match = {
-		class = "^steam_proton$",
-		title = "^Overwatch$",
-		xwayland = true,
-		float = true,
-		fullscreen = false,
-		pin = false,
-	},
-
-	no_focus = true,
-})
-
--- Layer rules also return a handle.
--- local overlayLayerRule = hl.layer_rule({
---     name  = "no-anim-overlay",
---     match = { namespace = "^my-overlay$" },
---     no_anim = true,
--- })
--- overlayLayerRule:set_enabled(false)
-
--- Hyprland-run windowrule
-hl.window_rule({
-	name = "move-hyprland-run",
-	match = { class = "hyprland-run" },
-
-	move = "20 monitor_h-120",
-	float = true,
-})
 ------------------------------
 ---------- PLUGINS -----------
 ------------------------------
