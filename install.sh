@@ -20,7 +20,7 @@ fi
 
 # 3. Установка пакетов из AUR
 echo "Установка пакетов из AUR"
-paru -S --needed noctalia-git happ-desktop-bin vesktop-bin adw-gtk-theme apple_cursor cliphist noctalia-greeter-git
+paru -S --needed noctalia-git hyprland-preview-share-picker-git happ-desktop-bin vesktop-bin adw-gtk-theme apple_cursor cliphist noctalia-greeter-git
 
 # 4. Установка Zsh4Humans
 echo "Установка Zsh4Humans..."
