@@ -146,7 +146,8 @@ widget_order = [
     "desktop-widget-0000000000000007",
     "desktop-widget-0000000000000009",
     "desktop-widget-000000000000000a",
-    "desktop-widget-000000000000000b"
+    "desktop-widget-000000000000000b",
+    "desktop-widget-000000000000000c"
 ]
 
     [desktop_widgets.grid]
@@ -185,26 +186,26 @@ widget_order = [
 
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 48.0
-    box_width = 96.0
-    cx = 3128.0
-    cy = 136.0
+    box_width = 112.0
+    cx = 3158.0
+    cy = 206.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
-    rotation = -0.0
+    rotation = 0.0
     type = "sysmon"
 
         [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
         background = false
         display = "gauge"
+        gauge_layout = "horizontal"
         stat = "cpu_usage"
-        stat2 = "cpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 48.0
-    box_width = 96.0
-    cx = 3232.0
-    cy = 136.0
+    box_width = 112.0
+    cx = 3272.0
+    cy = 206.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -216,13 +217,12 @@ widget_order = [
         display = "gauge"
         gauge_layout = "horizontal"
         stat = "cpu_temp"
-        stat2 = "cpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000005]
-    box_height = 56.0
-    box_width = 96.0
-    cx = 3232.0
-    cy = 192.0
+    box_height = 48.0
+    box_width = 112.0
+    cx = 3158.0
+    cy = 272.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -233,31 +233,30 @@ widget_order = [
         background = false
         display = "gauge"
         gauge_layout = "horizontal"
-        stat = "gpu_temp"
-        stat2 = "cpu_temp"
+        stat = "gpu_usage"
 
     [desktop_widgets.widget.desktop-widget-0000000000000006]
     box_height = 48.0
-    box_width = 96.0
-    cx = 3128.0
-    cy = 188.0
+    box_width = 112.0
+    cx = 3272.0
+    cy = 272.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
-    rotation = -0.0
+    rotation = 0.0
     type = "sysmon"
 
         [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
         background = false
         display = "gauge"
-        stat = "gpu_usage"
-        stat2 = "cpu_temp"
+        gauge_layout = "horizontal"
+        stat = "gpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000007]
     box_height = 48.0
-    box_width = 192.0
-    cx = 3176.0
-    cy = 240.0
+    box_width = 112.0
+    cx = 3158.0
+    cy = 338.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -267,30 +266,30 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000007.settings]
         background = false
         display = "gauge"
+        gauge_layout = "horizontal"
         stat = "ram_pct"
-        stat2 = "cpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000008]
-    box_height = 256.0
-    box_width = 272.0
+    box_height = 340.0
+    box_width = 320.0
     cx = 3176.0
-    cy = 176.0
+    cy = 266.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
-    rotation = -0.0
+    rotation = 0.0
     type = "label"
 
         [desktop_widgets.widget.desktop-widget-0000000000000008.settings]
-        background_opacity = 0.53
+        background_opacity = 0.76
         opacity = 1.0
         title = ""
 
     [desktop_widgets.widget.desktop-widget-0000000000000009]
-    box_height = 48.0
-    box_width = 192.0
+    box_height = 40.0
+    box_width = 272.0
     cx = 3176.0
-    cy = 80.0
+    cy = 146.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -300,15 +299,15 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000009.settings]
         background = false
         color = "primary"
-        font_family = "FreeSans"
+        font_family = "Inter Variable"
         opacity = 1.0
         title = "Системный монитор"
 
     [desktop_widgets.widget.desktop-widget-000000000000000a]
-    box_height = 24.0
-    box_width = 32.0
+    box_height = 32.0
+    box_width = 48.0
     cx = 3056.0
-    cy = 136.0
+    cy = 206.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -318,14 +317,15 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
         background = false
         color = "primary"
+        font_family = "Inter Variable"
         opacity = 1.0
         title = "CPU"
 
     [desktop_widgets.widget.desktop-widget-000000000000000b]
     box_height = 32.0
-    box_width = 32.0
+    box_width = 48.0
     cx = 3056.0
-    cy = 192.0
+    cy = 272.0
     output = "DP-1"
     placement_height = 1440.0
     placement_width = 3440.0
@@ -335,8 +335,27 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
         background = false
         color = "primary"
+        font_family = "Inter Variable"
         opacity = 1.0
         title = "GPU"
+
+    [desktop_widgets.widget.desktop-widget-000000000000000c]
+    box_height = 32.0
+    box_width = 48.0
+    cx = 3056.0
+    cy = 338.0
+    output = "DP-1"
+    placement_height = 1440.0
+    placement_width = 3440.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000c.settings]
+        background = false
+        color = "primary"
+        font_family = "Inter Variable"
+        opacity = 1.0
+        title = "RAM"
 
 [dock]
 active_monitor_only = false
@@ -399,7 +418,6 @@ wifi_enabled = []
 
 [hot_corners]
 delay_ms = 0
-enabled = false
 
     [hot_corners.bottom_left]
     action = "none"
@@ -410,7 +428,7 @@ enabled = false
     command = ""
 
     [hot_corners.top_left]
-    action = "none"
+    action = "launcher"
     command = ""
 
     [hot_corners.top_right]
@@ -899,7 +917,6 @@ umbriel_overview_type_to_launch_enabled = false
     annotate = false
     close_on_copy = true
     close_on_save = true
-    confirm_region = false
     copy_to_clipboard = true
     directory = "/home/goyda/SSD/Screenshots"
     filename_pattern = ""
